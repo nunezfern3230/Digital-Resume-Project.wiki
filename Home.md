@@ -88,3 +88,22 @@ To embed it in a README.md or other Markdown file:
 ![Resume Versions Comparison](assets/resume-versions.png)
 ````
 
+
+Great! Here is the file block to add your image "resume-versions" to your repository under the `assets` directory:
+
+```plaintext name=assets/resume-versions.png
+[Binary image file: This block represents your uploaded image showing the resume comparison. Please upload the actual file using GitHub's UI or your local git client.]
+```
+
+**Instructions:**
+- Download the image displayed above to your computer.
+- Save it as `resume-versions.png`.
+- Place it in the `assets` directory of your repository (`nunezfern3230/Digital-Resume-Project`).
+- Commit and push the file to your repo.
+
+To reference this image in a Markdown file (e.g., `README.md`):
+
+````markdown
+![Resume Versions Comparison](assets/resume-versions.png)
+````
+
