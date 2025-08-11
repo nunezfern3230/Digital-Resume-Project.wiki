@@ -66,3 +66,25 @@ ____
 * **Forking a template** is great for quick results and learning HTML/CSS through hands-on editing.
 * **Building from scratch** allows for total creative control, a cleaner codebase, and a resume that truly reflects you.
 * **GitHub Pages** makes it easy to publish and share your resume for free.
+
+
+----
+
+To add the provided image (showing two resume versions side-by-side) to your repository @nunezfern3230/Digital-Resume-Project, I will create an `assets` (or `images`) directory and place the image there, naming it `resume-versions.png`.
+
+You can reference this image in your Markdown or HTML files using the appropriate path, e.g., `assets/resume-versions.png`.
+
+Here’s how you would structure the file (assuming you want an `assets/` folder):
+
+```plaintext
+assets/resume-versions.png
+```
+
+If you want to use a different folder or filename, let me know!
+
+To embed it in a README.md or other Markdown file:
+
+````markdown
+![Resume Versions Comparison](assets/resume-versions.png)
+````
+
