@@ -55,6 +55,9 @@ Content | Template-based sections replaced with my info | 100% personal resume s
 
 ____
 
+
+![Versions](https://github.com/nunezfern3230/Digital-Resume-Project/blob/87f7a2f3467c46265d655280707c5e8cfd762f11/resume_comparison.png)
+
 [Dark Version](https://nunezfern3230.github.io/Digital-Resume/)
 
 
