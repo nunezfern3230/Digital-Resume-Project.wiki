@@ -107,3 +107,63 @@ To reference this image in a Markdown file (e.g., `README.md`):
 ![Resume Versions Comparison](assets/resume-versions.png)
 ````
 
+
+## step-by-step guide to upload your image 
+(`resume-versions.png`) to your repository (`nunezfern3230/Digital-Resume-Project`) and reference it in README or another Markdown file.
+
+
+ 1. Prepare Your Image
+
+- Save the image from your computer as `resume-versions.png`.
+
+ 2. Upload the Image to Your Repository
+
+### **Option A: Using GitHub Web Interface**
+1. Visit your repository: [nunezfern3230/Digital-Resume-Project](https://github.com/nunezfern3230/Digital-Resume-Project)
+2. Click the **"Add file"** button and select **"Upload files"**.
+3. If you don’t already have an `assets` folder, create one:
+   - Click **"Create new file"** and name it `assets/.keep` (or any dummy file).
+   - Commit this file to create the folder.
+   - Now you can upload files to `assets/`.
+4. Go to **"Upload files"** again.
+5. Drag and drop your `resume-versions.png` file into the `assets` folder.
+6. Click **"Commit changes"** at the bottom.
+
+### **Option B: Using Git (local computer)**
+1. Clone your repository:
+   ```bash
+   git clone https://github.com/nunezfern3230/Digital-Resume-Project.git
+   cd Digital-Resume-Project
+   ```
+2. Create the `assets` directory if it doesn't exist:
+   ```bash
+   mkdir -p assets
+   ```
+3. Move your `resume-versions.png` file into the `assets` directory.
+4. Stage and commit the file:
+   ```bash
+   git add assets/resume-versions.png
+   git commit -m "Add resume versions comparison image"
+   git push
+   ```
+
+---
+
+## 3. Reference the Image in Markdown
+
+Add this line wherever you want the image to appear (e.g., in `README.md`):
+
+````markdown
+![Resume Versions Comparison](assets/resume-versions.png)
+````
+
+---
+
+## 4. Check Your Work
+
+- Visit your repository on GitHub.
+- Open the Markdown file where you added the reference.
+- Confirm the image displays correctly.
+
+---
+
